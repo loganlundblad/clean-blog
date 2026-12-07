@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A travel-inspired list of standout beaches around the world.">
+    <title>Beaches Around the World</title>
+    <link rel="stylesheet" href="css/scratch.css">
+</head>
+<body>
+    <div class="page-shell" id="top">
+        <nav class="page-nav" aria-label="Page navigation">
+            <a href="index.html">← Back to Logan's resume</a>
+            <div class="nav-links">
+                <a href="#destinations">Beach list</a>
+                <a href="#trip-planner">Trip planner</a>
+                <a href="#video">Travel video</a>
+                <a href="#water-data">Storm data</a>
+                <a href="pet-match.html">Pet match game</a>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">A little inspiration for your next escape</p>
+                <h1>Beaches worth dreaming about.</h1>
+                <p>From bright turquoise lagoons to dramatic black-sand shores, beaches around the world offer their own kind of magic.</p>
+                <a class="button-link" href="#destinations">Explore the beach list</a>
+            </div>
+            <figure class="hero-image">
+                <img src="assets/img/beachlandscape.jpg" alt="Tropical beach with turquoise water, pale sand, and palm trees">
+                <figcaption>A tropical shoreline to start the daydreaming.</figcaption>
+            </figure>
+        </header>
+
+        <main>
+            <section class="content-card" id="destinations">
+                <p class="eyebrow">Five standout shorelines</p>
+                <h2>A world beach bucket list</h2>
+                <p>This is a travel wish list, not a formal ranking. Each destination has a different landscape, color, and atmosphere.</p>
+                <div class="destination-grid">
+                    <article class="destination-card">
+                        <p class="destination-region">Whitsunday Islands, Australia</p>
+                        <h3>Whitehaven Beach</h3>
+                        <p>Known for its bright silica sand and the swirling patterns of Hill Inlet, Whitehaven is a striking stretch of the Great Barrier Reef region.</p>
+                    </article>
+                    <article class="destination-card">
+                        <p class="destination-region">Providenciales, Turks and Caicos</p>
+                        <h3>Grace Bay</h3>
+                        <p>A long sweep of pale sand beside clear water makes Grace Bay a classic Caribbean beach escape.</p>
+                    </article>
+                    <article class="destination-card">
+                        <p class="destination-region">La Digue, Seychelles</p>
+                        <h3>Anse Source d'Argent</h3>
+                        <p>Granite boulders, palms, and shallow turquoise water give this beach one of the most recognizable island landscapes.</p>
+                    </article>
+                    <article class="destination-card">
+                        <p class="destination-region">Harbour Island, Bahamas</p>
+                        <h3>Pink Sands Beach</h3>
+                        <p>Its rosy shoreline and calm, clear shallows make this Bahamian coast especially memorable.</p>
+                    </article>
+                    <article class="destination-card">
+                        <p class="destination-region">South Coast, Iceland</p>
+                        <h3>Reynisfjara</h3>
+                        <p>Black volcanic sand, basalt columns, and Atlantic surf create a dramatic contrast to tropical beaches.</p>
+                    </article>
+                    <article class="destination-card">
+                        <p class="destination-region">Bora Bora, French Polynesia</p>
+                        <h3>Matira Beach</h3>
+                        <p>A soft-sand shoreline opens onto the vivid blues of Bora Bora's famous lagoon.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="content-card" id="trip-planner">
+                <p class="eyebrow">Make the most of the day</p>
+                <h2>A simple beach-trip plan</h2>
+                <p>Use this quick outline to turn a destination idea into a thoughtful trip.</p>
+                <ol class="beach-plan">
+                    <li>
+                        Choose the kind of shoreline you want.
+                        <ul>
+                            <li>For calm lagoon views, look at island destinations.</li>
+                            <li>For dramatic scenery, consider volcanic or rocky coasts.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        Pick a season and check the details.
+                        <ul>
+                            <li>Review local weather, transport, and access information.</li>
+                            <li>Look up conservation rules and any visitor limits.</li>
+                        </ul>
+                    </li>
+                    <li>Leave room in the itinerary to explore beyond the sand.</li>
+                </ol>
+            </section>
+
+            <section class="content-card game-card">
+                <p class="eyebrow">A little side quest</p>
+                <h2>Meet the pet-match game</h2>
+                <p>Take a break from planning and match pairs of playful dog and cat cards.</p>
+                <a class="button-link" href="pet-match.html">Play the pet-match game</a>
+            </section>
+
+            <div class="feature-grid">
+                <section class="content-card media-card" id="video">
+                    <p class="eyebrow">A visual tour</p>
+                    <h2>Beautiful beaches around the world</h2>
+                    <p>Watch a travel-video roundup for more ideas to add to your beach wish list.</p>
+                    <div class="media-frame">
+                        <iframe
+                            src="https://www.youtube-nocookie.com/embed/3Ay4Sk7NRCY"
+                            title="10 Most Beautiful Beaches in the World travel video"
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </section>
+
+                <section class="content-card" id="water-data">
+                    <p class="eyebrow">A coastal travel lens</p>
+                    <h2>Explore storm tracks</h2>
+                    <p>Storm patterns can shape coastal travel seasons. Explore the map, filters, and wind-speed chart in this interactive Tableau view.</p>
+                    <div class="tableau-frame">
+                        <iframe
+                            src="https://public.tableau.com/views/RegionalSampleWorkbook/Storms?:showVizHome=no&amp;:embed=true"
+                            title="Interactive Tableau map and chart of storm tracks and wind speed"
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                    <p class="embed-fallback">If the visualization does not load, <a href="https://public.tableau.com/views/RegionalSampleWorkbook/Storms?:showVizHome=no" target="_blank" rel="noopener noreferrer">open it on Tableau Public</a>.</p>
+                </section>
+            </div>
+        </main>
+
+        <footer class="page-footer">
+            <p>Where would you go for your next beach day?</p>
+            <a href="#top">Back to top ↑</a>
+        </footer>
+    </div>
+</body>
+</html>

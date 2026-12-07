@@ -1,0 +1,266 @@
+:root {
+    color-scheme: light;
+    --ink: #14323b;
+    --muted: #45636b;
+    --ocean: #087e8b;
+    --deep-ocean: #07545f;
+    --sand: #fffaf0;
+    --line: #c5dfe0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(180deg, #d9f0ef 0, #f3faf7 28rem, #f3faf7 100%);
+    color: var(--ink);
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    line-height: 1.65;
+}
+
+a {
+    color: var(--deep-ocean);
+}
+
+a:focus-visible {
+    outline: 3px solid #e29b3f;
+    outline-offset: 3px;
+}
+
+.page-shell {
+    width: min(1120px, calc(100% - 2rem));
+    margin: 0 auto;
+}
+
+.page-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem 0;
+    font-weight: 700;
+}
+
+.page-nav a {
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.25rem;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 2rem;
+    padding: clamp(2rem, 6vw, 5rem);
+    border-radius: 1.5rem;
+    background: var(--deep-ocean);
+    color: white;
+}
+
+.hero h1,
+h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.15;
+}
+
+.hero h1 {
+    margin: 0.4rem 0 1rem;
+    font-size: clamp(2.4rem, 5vw, 4.2rem);
+}
+
+.hero-copy > p:not(.eyebrow) {
+    max-width: 34rem;
+    color: #e5f4f3;
+    font-size: 1.1rem;
+}
+
+.eyebrow {
+    margin: 0;
+    color: #b7e5df;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.button-link {
+    display: inline-block;
+    margin-top: 0.7rem;
+    padding: 0.7rem 1rem;
+    border-radius: 999px;
+    background: #f6c66b;
+    color: #18333a;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.hero-image {
+    margin: 0;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    max-height: 20rem;
+    border: 5px solid rgba(255, 255, 255, 0.25);
+    border-radius: 1rem;
+    object-fit: cover;
+}
+
+.hero-image figcaption {
+    margin-top: 0.5rem;
+    color: #d3e8e7;
+    font-size: 0.85rem;
+}
+
+main {
+    padding: 2rem 0;
+}
+
+.content-card {
+    margin: 1.5rem 0;
+    padding: clamp(1.25rem, 4vw, 2.25rem);
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    background: var(--sand);
+    box-shadow: 0 0.5rem 1.5rem rgba(20, 50, 59, 0.06);
+}
+
+.content-card h2 {
+    margin: 0.45rem 0 0.8rem;
+    color: var(--deep-ocean);
+    font-size: clamp(1.7rem, 3vw, 2.3rem);
+}
+
+.content-card .eyebrow {
+    color: var(--ocean);
+}
+
+.beach-plan > li {
+    margin: 1rem 0;
+    padding-left: 0.25rem;
+    font-weight: 700;
+}
+
+.beach-plan ul {
+    margin-top: 0.4rem;
+    color: var(--muted);
+    font-weight: 400;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.destination-card {
+    padding: 1.1rem;
+    border: 1px solid var(--line);
+    border-radius: 0.8rem;
+    background: white;
+}
+
+.destination-card h3 {
+    margin: 0.2rem 0 0.5rem;
+    color: var(--deep-ocean);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.35rem;
+    line-height: 1.2;
+}
+
+.destination-card p:last-child {
+    margin-bottom: 0;
+}
+
+.destination-region {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 1.5rem;
+}
+
+.media-frame,
+.tableau-frame {
+    overflow: hidden;
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    background: #e5f1f0;
+}
+
+.media-frame {
+    aspect-ratio: 16 / 9;
+}
+
+.media-frame iframe,
+.tableau-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.tableau-frame {
+    height: 32rem;
+}
+
+.embed-fallback {
+    font-size: 0.9rem;
+}
+
+.page-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.5rem 0 2.5rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+}
+
+.page-footer p {
+    margin: 0;
+}
+
+@media (max-width: 760px) {
+    .page-nav,
+    .page-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 0.75rem 1rem;
+    }
+
+    .hero,
+    .destination-grid,
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tableau-frame {
+        height: 28rem;
+    }
+}
